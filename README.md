@@ -125,6 +125,7 @@ This project demonstrates how SQL can be used to transform raw retail inventory 
 ### Data Exploration
 
 1. Count Total Records
+
 <img width="648" height="314" alt="image" src="https://github.com/user-attachments/assets/5203d297-fa8f-4f84-b678-07b645a7a6cd" />
 
 2. View Sample Data
