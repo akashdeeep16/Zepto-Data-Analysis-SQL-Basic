@@ -182,5 +182,3 @@ This project demonstrates how SQL can be used to transform raw retail inventory 
 
 
 
-
-To make it even stronger, consider creating a **Power BI dashboard** using the cleaned Zepto data. This would showcase an end-to-end workflow from **SQL → Power BI**, which is highly valued by recruiters.
